@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.emorycalvin197_del.twa",
+        "sha256_cert_fingerprints": ["14:A7:A5:CB:28:0A:D0:28:A9:93:5F:C5:87:63:E1:42:9A:0D:95:7E:21:1E:F7:0C:77:3D:63:89:E0:84:34:1B"]
+      }
+    }]
